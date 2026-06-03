@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background: white;
+    color: black;
+}
+header{
+    background: black;
+    padding: 15px 50px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    color: white;
+    font-size: 30px;
+}
+nav li{
+    list-style: none;
+    display: flex;
+}
+nav ul{
+    display: flex;
+}
+nav ul li{
+    margin-left: 25px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    color: orangered;
+    background-color: white;
+    padding: 5px;
+    border-radius: 15%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
